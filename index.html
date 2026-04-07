@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lugar - Real Estate</title>
+  <!-- Google Fonts: Mulish -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="app">
+    <header class="header">
+      <div class="container header-container">
+        <div class="logo" data-aos="fade-in">Lugar</div>
+
+        <button class="burger-menu" data-aos="fade-in" data-aos-delay="100" id="burger-menu" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <nav class="navbar" data-aos="fade-in" data-aos-delay="100" id="navbar">
+          <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        <div class="hero-content" data-aos="fade-in" data-aos-delay="200">
+          <h1>A home is built with love and dreams</h1>
+          <p>Real estate farm that makes your dreams true</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary">Our projects</button>
+            <button class="btn btn-secondary">Contact us</button>
+          </div>
+        </div>
+        <div class="hero-image" data-aos="fade-in" data-aos-delay="400">
+          <div class="image-wrapper">
+            <img src="/hero-image.png" alt="House built with love">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-container">
+        <div class="about-image" data-aos="fade-in" data-aos-delay="100">
+          <div class="image-wrapper">
+            <img src="/about-image.png" alt="About Lugar Real Estate">
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-in" data-aos-delay="300">
+          <h2>Award winning real estate company in Dubai</h2>
+          <p>Semper arcu mauris aliquam lacus. Massa erat vitae ultrices pharetra scelerisque. Ipsum, turpis facilisis
+            tempor pulvinar in lobortis ornare magna.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-label">Previous projects</span>
+              <span class="stat-value">34+</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">years experience</span>
+              <span class="stat-value">20y</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Ongoing projects</span>
+              <span class="stat-value">12</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="container projects-container">
+        <div class="projects-header" data-aos="fade-in">
+          <div class="projects-title">
+            <h2>Ongoing projects</h2>
+            <p>Turpis facilisis tempor pulvinar in lobortis ornare magna.</p>
+          </div>
+          <div class="projects-nav">
+            <button class="swiper-button-prev-custom">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" fill="#AFD4E2" />
+              </svg>
+            </button>
+            <button class="swiper-button-next-custom">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8-8-8z" fill="#AFD4E2" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="swiper projects-slider">
+          <div class="swiper-wrapper">
+            <!-- Card 1 -->
+            <div class="swiper-slide project-card" data-aos="fade-in" data-aos-delay="100">
+              <img src="/project-1.png" alt="Vintage Villa">
+              <div class="project-info">
+                <h3>Vintage Villa</h3>
+                <p>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                      fill="#1E3240" />
+                  </svg>
+                  2715 Ash Dr. San Jose, Dubai
+                </p>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="swiper-slide project-card" data-aos="fade-in" data-aos-delay="200">
+              <img src="/project-2.png" alt="Tonga Villa">
+              <div class="project-info">
+                <h3>Tonga Villa</h3>
+                <p>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                      fill="#1E3240" />
+                  </svg>
+                  1901 Thornridge Cir. Shiloh 81063
+                </p>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="swiper-slide project-card" data-aos="fade-in" data-aos-delay="300">
+              <img src="/project-3.png" alt="Penthouse">
+              <div class="project-info">
+                <h3>Penthouse</h3>
+                <p>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                      fill="#1E3240" />
+                  </svg>
+                  2464 Royal Ln. Mesa, 45463
+                </p>
+              </div>
+            </div>
+            <!-- Card 4 (Duplicate for demonstration of slider) -->
+            <div class="swiper-slide project-card" data-aos="fade-in" data-aos-delay="400">
+              <img src="/project-1.png" alt="Vintage Villa">
+              <div class="project-info">
+                <h3>Vintage Villa</h3>
+                <p>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                      fill="#1E3240" />
+                  </svg>
+                  2715 Ash Dr. San Jose, Dubai
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- TESTIMONIAL SECTION -->
+    <section class="testimonial-section" id="testimonials">
+      <div class="container testimonial-container">
+        <div class="testimonial-header" data-aos="fade-in" data-aos-delay="100">
+          <h2>Testimonial</h2>
+          <button class="btn-primary">View all</button>
+        </div>
+        <div class="testimonial-slider-container" data-aos="fade-in" data-aos-delay="200">
+          <button class="testimonial-prev">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="swiper testimonial-slider">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="testimonial-card">
+                  <img src="/testimonial-1.png" alt="Testimonial author" class="testimonial-image">
+                  <div class="testimonial-content">
+                    <svg class="quote-icon" width="46" height="34" viewBox="0 0 46 34" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12.9375 0H0V16.1875L5.75 33.4375H18.6875L12.9375 16.1875V0ZM40.25 0H27.3125V16.1875L33.0625 33.4375H46L40.25 16.1875V0Z"
+                        fill="#1E3240" fill-opacity="0.1" />
+                    </svg>
+                    <h3>Lorem ipsum dolor sit amet.</h3>
+                    <p class="quote-text">Aliquam sed convallis risus. Sed sed dui ac leo mattis ultrices vel at justo.
+                      Phasellus id dignissim magna.</p>
+                    <p class="author-name">Alex Lee</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Repeat for another slide just to show functionality -->
+              <div class="swiper-slide">
+                <div class="testimonial-card">
+                  <img src="/testimonial-1.png" alt="Testimonial author" class="testimonial-image">
+                  <div class="testimonial-content">
+                    <svg class="quote-icon" width="46" height="34" viewBox="0 0 46 34" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12.9375 0H0V16.1875L5.75 33.4375H18.6875L12.9375 16.1875V0ZM40.25 0H27.3125V16.1875L33.0625 33.4375H46L40.25 16.1875V0Z"
+                        fill="#1E3240" fill-opacity="0.1" />
+                    </svg>
+                    <h3>Lorem ipsum dolor sit amet.</h3>
+                    <p class="quote-text">Phasellus id dignissim magna. Aliquam sed convallis risus. Sed sed dui ac leo
+                      mattis ultrices vel at justo.</p>
+                    <p class="author-name">Sara Connor</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="testimonial-next">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+  </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-container">
+      <div class="contact-left" data-aos="fade-in"></div>
+      <div class="contact-right" data-aos="fade-in" data-aos-delay="200">
+        <div class="contact-header">
+          <h2>Contact us</h2>
+          <p>Turpis facilisis tempor pulvinar in lobortis ornare magna.</p>
+        </div>
+        <form class="contact-form">
+          <div class="form-row">
+            <input type="text" placeholder="First name" required />
+            <input type="text" placeholder="Last name" required />
+          </div>
+          <div class="form-row">
+            <input type="email" placeholder="Email address" required />
+            <input type="tel" placeholder="Phone number" required />
+          </div>
+          <div class="form-row">
+            <textarea placeholder="Description" rows="4"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Get a quote</button>
+            <p class="spam-disclaimer">We don’t sell your email and spam</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top" data-aos="fade-in">
+        <div class="footer-col brand-col">
+          <h3>Lugar</h3>
+          <ul class="contact-list">
+            <li><svg width="14" height="18" viewBox="0 0 14 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M7 0C3.13 0 0 3.13 0 7C0 12.25 7 18 7 18C7 18 14 12.25 14 7C14 3.13 10.87 0 7 0ZM7 9.5C5.62 9.5 4.5 8.38 4.5 7C4.5 5.62 5.62 4.5 7 4.5C8.38 4.5 9.5 5.62 9.5 7C9.5 8.38 8.38 9.5 7 9.5Z"
+                  fill="#BDBDBD" />
+              </svg><span>2118 Thornridge Cir.<br>Dubai, UAE 35624</span></li>
+            <li><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M13.71 10.87L11.53 10.51C11.13 10.45 10.74 10.56 10.46 10.84L8.76 12.54C6.38 11.33 4.67 9.62 3.46 7.24L5.16 5.54C5.44 5.26 5.55 4.87 5.49 4.47L5.13 2.29C5.03 1.55 4.4 1 3.64 1H2C1.17 1 0.46 1.7 0.5 2.53C0.84 9.17 6.83 15.16 13.47 15.5C14.3 15.54 15 14.83 15 14V12.36C15 11.6 14.45 10.97 13.71 10.87Z"
+                  fill="#BDBDBD" />
+              </svg><span>+33 415 65356 - 9</span></li>
+            <li><svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M16 0H2C0.9 0 0.00999999 0.9 0.00999999 2L0 12C0 13.1 0.9 14 2 14H16C17.1 14 18 13.1 18 12V2C18 0.9 17.1 0 16 0ZM16 4L9 8.375L2 4V2L9 6.375L16 2V4Z"
+                  fill="#BDBDBD" />
+              </svg><span>contact@lugar.com</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Project</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal Links</h4>
+          <ul>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Conditions</a></li>
+            <li><a href="#">Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Social media</h4>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom" data-aos="fade-in" data-aos-delay="200">
+        <p>Copyright &copy; 2022 Lugar Inc.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
